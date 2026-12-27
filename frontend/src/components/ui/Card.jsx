@@ -1,0 +1,7 @@
+export default function Card({ className = "", children }) {
+  return (
+    <section className={`rounded-2xl border border-line bg-surface ${className}`}>
+      {children}
+    </section>
+  );
+}

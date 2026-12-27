@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+groq
+python-dotenv
+ultralytics==8.4.259
+opencv-python
+lap
+python-multipart
+pillow
+prometheus-client
+psutil
+pymongo
+mongomock
+qrcode[pil]
+tzdata

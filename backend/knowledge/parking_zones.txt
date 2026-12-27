@@ -1,0 +1,13 @@
+PARKVISION AI - PARKING ZONES
+SAMPLE DATA FOR DEMONSTRATION ONLY.
+
+## Main zone
+All monitored slots belong to one zone called Main.
+Slot numbers start with S, for example S1, S2 and S3.
+It is an open-air parking area.
+
+## Entry and exit
+Use the marked entrance and exit. Follow the direction arrows.
+
+## Live availability
+The number of free slots changes all the time. Ask the assistant for current availability.

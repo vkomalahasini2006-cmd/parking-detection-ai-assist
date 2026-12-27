@@ -1,0 +1,5 @@
+.env
+.venv/
+.secret_key
+uploads/
+__pycache__/

@@ -1,0 +1,19 @@
+PARKVISION AI - FREQUENTLY ASKED QUESTIONS
+
+## How does the system know if a slot is free?
+A camera view of the parking lot is analysed. Each marked slot is checked and labelled occupied or vacant. The current demo uses a pre-recorded video, not a live camera.
+
+## What do occupied and vacant mean?
+Occupied means something is detected inside the slot. Vacant means the slot appears empty.
+
+## How quickly does a status change?
+The video is checked about once a second. A status changes after 3 matching checks, so expect a delay of about 3 seconds.
+
+## Can the system be wrong?
+Yes. Shadows, painted markings, people or a poor camera view can cause mistakes. Please follow the signs and staff at the site.
+
+## Can I reserve a slot?
+Online reservation is not available in this version.
+
+## Does the system read number plates?
+No.
